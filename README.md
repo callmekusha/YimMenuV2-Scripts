@@ -1,4 +1,4 @@
-# YimMenuV2 Business Scripts
+# YimMenuV2 Business Scripts (Working as of December 7th, 2026)
 
 Lua scripts for [YimMenuV2](https://github.com/YimMenu/YimMenuV2) that handle GTA Online business chores: restocking, resupplying, production, popularity, heat, easy sell missions, and a pair of bodyguards.
 
