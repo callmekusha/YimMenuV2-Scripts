@@ -1,6 +1,6 @@
 # YimMenuV2 Business Scripts
 
-Lua scripts for [YimMenuV2](https://github.com/YimMenu/YimMenuV2) that handle GTA Online business chores: restocking, resupplying, production, popularity, heat, easy sell missions, and a pair of bodyguards.
+Lua scripts for [YimMenuV2](https://github.com/YimMenu/YimMenuV2) that handle GTA Online (enhanced and not logacy) business chores: restocking, resupplying, production, popularity, heat, easy sell missions, and a pair of bodyguards.
 
 Written for **GTA V Enhanced, title update 1.73** (game build 1158). Globals and tunables come from the decompiled 1.73 game scripts and from Samurai's Scripts (SSV2-enhanced). A later game update can change these, so check each script still works after GTA updates.
 
