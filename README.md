@@ -33,6 +33,13 @@ Written for **GTA V Enhanced, title update 1.73** (game build 1158). Globals and
 
 Copy the `.lua` files into the **disabled** folder: `%AppData%\YimMenuV2\scripts\disabled`
 
+1. Press **`Win` + `R`** on your keyboard to open the Run dialog.
+2. Type `%AppData%` into the text box.
+3. Press **`Enter`** or click **OK**.
+4. Then go to folder `%AppData%\YimMenuV2\scripts\disabled`
+
+`YimMenuV2\scripts\` will be there if you ran YimMenuV2 before. You can create the disabled folder. 
+
 Keep them there when you're not using them. A script in the main `scripts` folder is enabled and runs as soon as YimMenuV2 loads, so leave only the ones you're using there.
 
 ## Enabling and disabling scripts in YimMenuV2
