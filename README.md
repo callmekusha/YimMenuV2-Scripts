@@ -184,7 +184,7 @@ Spawns bodyguards with the same combat settings as SSV2's:
 
 ## Credits
 
-- **[Biz-teroids](https://www.unknowncheats.me/forum/4539651-post233.html):** the original script the restock, resupply, production, popularity and Money Fronts scripts are based on. `Biz-teroids.lua` is kept in `scripts\disabled` for reference.
+- **[Biz-teroids](https://www.unknowncheats.me/forum/4539651-post233.html):** the original script the restock, resupply, production, popularity and Money Fronts scripts are based on.
 - **[Samurai's Scripts (SSV2-enhanced)](https://github.com/YimMenu-Lua/Samurais-Scripts):** the methods behind Money Fronts, Master Control Terminal, the Nightclub stock option, Easy Sell Missions and Bodyguards.
 - **[acidlabsdev/gtav-enhanced-scripts](https://github.com/acidlabsdev/gtav-enhanced-scripts):** decompiled GTA V Enhanced game scripts, used to find and check the 1.73 globals and tunables.
 - **Silenthy6 (SilentSalo):** the MC business slot lookup in MC Production.
